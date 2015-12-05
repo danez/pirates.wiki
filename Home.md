@@ -1,0 +1,1 @@
+Arrrrrrr, Welcome to the Pirates wiki! There's not a whole lot here right now, feel free to help add some stuff if you'd like.
