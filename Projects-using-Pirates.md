@@ -2,13 +2,7 @@ Arrrrrr! Here lie the projects that have switched to using Pirates for their req
 
 ### Projects that use Pirates
 
-* No one yet, as Pirates has just been released! Submit PRs to your favorite projects to have them switch to pirates, then add them to this list and the list below.
-
-
-### Projects that have open PRs/forks that use Pirates
-
-* Babel: [babel/babel#3139](https://github.com/babel/babel/pull/3139).
-* Istanbul v1 (Well, technically istanbul-lib-hooks): [istanbuljs/istanbul-lib-hooks#5](https://github.com/istanbuljs/istanbul-lib-hook/pull/5)
+* babel-register v7
 
 
 ### Projects with bad require hooks.
