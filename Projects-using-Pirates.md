@@ -8,5 +8,5 @@ Arrrrrr! Here lie the projects that have switched to using Pirates for their req
 ### Projects with bad require hooks.
 Most non-pirate require hooks will still work fine with pirates, or other require hooks in general. These hooks don't.
 
-* Babel 6 (See Above, [babel/babel#3062](https://github.com/babel/babe/pull/3062))
+* Babel 6 (See Above, [babel/babel#3062](https://github.com/babel/babel/pull/3062))
 
