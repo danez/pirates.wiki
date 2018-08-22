@@ -3,7 +3,7 @@ Arrrrrr! Here lie the projects that have switched to using Pirates for their req
 ### Projects that use Pirates
 
 * babel-register v7
-* [jsy-register](https://github.com/jsy-lang/jsy-register)
+* [jsy-node](https://github.com/jsy-lang/jsy-node)
 
 
 ### Projects with bad require hooks.
