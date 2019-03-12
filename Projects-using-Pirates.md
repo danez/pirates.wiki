@@ -3,6 +3,7 @@ Arrrrrr! Here lie the projects that have switched to using Pirates for their req
 ### Projects that use Pirates
 
 * babel-register v7
+* [buble-register](https://github.com/vadimdemedes/buble-register)
 * [jsy-node](https://github.com/jsy-lang/jsy-node)
 * [Sucrase](https://github.com/alangpierce/sucrase)
 
