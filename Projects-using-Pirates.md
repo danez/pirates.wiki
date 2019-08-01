@@ -6,7 +6,7 @@ Arrrrrr! Here lie the projects that have switched to using Pirates for their req
 * [buble-register](https://github.com/vadimdemedes/buble-register)
 * [jsy-node](https://github.com/jsy-lang/jsy-node)
 * [Sucrase](https://github.com/alangpierce/sucrase)
-* [jsspec](https://github.com/jsspec/jsspec)
+* [JSSpec](https://github.com/jsspec/jsspec)
 
 ### Projects with bad require hooks.
 Most non-pirate require hooks will still work fine with pirates, or other require hooks in general. These hooks don't.
