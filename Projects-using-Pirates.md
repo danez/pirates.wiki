@@ -7,6 +7,7 @@ Arrrrrr! Here lie the projects that have switched to using Pirates for their req
 * [jsy-node](https://github.com/jsy-lang/jsy-node)
 * [Sucrase](https://github.com/alangpierce/sucrase)
 * [JSSpec](https://github.com/jsspec/jsspec)
+* [Nexus](https://github.com/graphql-nexus/nexus)
 
 ### Projects with bad require hooks.
 Most non-pirate require hooks will still work fine with pirates, or other require hooks in general. These hooks don't.
