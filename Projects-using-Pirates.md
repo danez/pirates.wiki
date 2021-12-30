@@ -9,6 +9,7 @@ Arrrrrr! Here lie the projects that have switched to using Pirates for their req
 * [JSSpec](https://github.com/jsspec/jsspec)
 * [Nexus](https://github.com/graphql-nexus/nexus)
 * [esbuild-register](https://github.com/egoist/esbuild-register)
+* [@swc/register](https://github.com/swc-project/register)
 
 ### Projects with bad require hooks.
 Most non-pirate require hooks will still work fine with pirates, or other require hooks in general. These hooks don't.
