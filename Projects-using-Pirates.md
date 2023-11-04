@@ -11,6 +11,7 @@ Arrrrrr! Here lie the projects that have switched to using Pirates for their req
 * [esbuild-register](https://github.com/egoist/esbuild-register)
 * [@swc/register](https://github.com/swc-project/register)
 * [@stagas/utr](https://github.com/stagas/utr)
+* [@tapjs/processinfo](https://github.com/tapjs/processinfo)
 
 ### Projects with bad require hooks.
 Most non-pirate require hooks will still work fine with pirates, or other require hooks in general. These hooks don't.
